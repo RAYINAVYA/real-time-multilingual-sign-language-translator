@@ -1,0 +1,8 @@
+opencv-python
+mediapipe
+scikit-learn
+pyttsx3
+googletrans==4.0.0-rc1
+numpy
+pandas
+joblib
